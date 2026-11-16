@@ -1,0 +1,47 @@
+[
+  {
+    "id": "interior",
+    "file": "arquitetura-interior",
+    "original": ".tools/architecture-high-ceiling-original.mp4",
+    "title": "Modern Minimalist Living Room with High Ceilings",
+    "author": "Alef Morais",
+    "sourcePage": "https://www.pexels.com/video/modern-minimalist-living-room-with-high-ceilings-38675644/",
+    "sourceFile": "https://videos.pexels.com/video-files/38675644/16428568_3840_2160_30fps.mp4"
+  },
+  {
+    "id": "escada",
+    "file": "arquitetura-escada",
+    "original": ".tools/architecture-staircase-original.mp4",
+    "title": "A Modern Staircase Design",
+    "author": "Max Vakhtbovych",
+    "sourcePage": "https://www.pexels.com/video/a-modern-staircase-design-7239156/",
+    "sourceFile": "https://videos.pexels.com/video-files/7239156/7239156-uhd_3840_2160_25fps.mp4"
+  },
+  {
+    "id": "fachada",
+    "file": "arquitetura-fachada",
+    "original": ".tools/architecture-facade-original.mp4",
+    "title": "Luxurious Modern Home Exterior at Sunset",
+    "author": "Alef Morais",
+    "sourcePage": "https://www.pexels.com/video/luxurious-modern-home-exterior-at-sunset-40807486/",
+    "sourceFile": "https://videos.pexels.com/video-files/40807486/17436264_3840_2160_30fps.mp4"
+  },
+  {
+    "id": "cozinha",
+    "file": "arquitetura-cozinha",
+    "original": ".tools/architecture-kitchen-original.mp4",
+    "title": "Luxury Modern Kitchen Interior Design",
+    "author": "Alef Morais",
+    "sourcePage": "https://www.pexels.com/video/luxury-modern-kitchen-interior-design-40807466/",
+    "sourceFile": "https://videos.pexels.com/video-files/40807466/17436194_3840_2160_30fps.mp4"
+  },
+  {
+    "id": "estar",
+    "file": "arquitetura-estar",
+    "original": ".tools/architecture-modern-original.mp4",
+    "title": "Modern Luxury Living Room with Tropical Views",
+    "author": "Alef Morais",
+    "sourcePage": "https://www.pexels.com/video/modern-luxury-living-room-with-tropical-views-40807484/",
+    "sourceFile": "https://videos.pexels.com/video-files/40807484/17436366_3840_2160_30fps.mp4"
+  }
+]

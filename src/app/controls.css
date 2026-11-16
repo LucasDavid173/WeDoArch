@@ -1,0 +1,71 @@
+/* Rolagem nativa preservada, sem barras visuais em páginas, diálogos ou campos. */
+* { scrollbar-width: none; -ms-overflow-style: none; }
+*::-webkit-scrollbar { display: none; width: 0; height: 0; }
+
+/* Base reutilizável com composição Radix e formas arredondadas. */
+.ui-button {
+  --control-bg: var(--text);
+  --control-text: var(--bg);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  min-height: 52px;
+  padding: 14px 24px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: var(--control-bg);
+  color: var(--control-text);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.4;
+  text-decoration: none;
+  cursor: pointer;
+  position: relative;
+  isolation: isolate;
+  transition: background-color .25s, border-color .25s, box-shadow .25s, transform .25s;
+}
+.ui-button svg { flex-shrink: 0; transition: transform .25s; }
+.ui-button:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 7px 20px #17231a16; }
+.ui-button:active:not(:disabled) { transform: translateY(0) scale(.98); }
+.ui-button:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+.ui-button:disabled { opacity: .48; cursor: not-allowed; box-shadow: none; transform: none; }
+.ui-button--primary:hover:not(:disabled) { background: color-mix(in srgb, var(--text) 85%, var(--accent)); }
+[data-theme="dark"] .ui-button--primary { --control-bg: #dbc09d; --control-text: #1b2b21; }
+[data-theme="dark"] .ui-button--primary:hover:not(:disabled) { background: #ebd0ac; }
+.ui-button--warm { --control-bg: #dfbc91; --control-text: #203026; border-color: #edcda6; }
+.ui-button--warm:hover:not(:disabled) { background: #f0cfa6; }
+.ui-button--outline { --control-bg: transparent; --control-text: var(--text); border-color: var(--line); }
+.ui-button--ghost { --control-bg: var(--surface-soft); --control-text: var(--text); border-color: var(--line); }
+.ui-button--outline:hover:not(:disabled), .ui-button--ghost:hover:not(:disabled) { background: var(--surface); border-color: var(--accent); }
+.ui-button--icon { width: 48px; height: 48px; min-width: 48px; min-height: 48px; padding: 0; gap: 0; border-radius: 50%; }
+.ui-button--default:hover:not(:disabled) > svg:last-child { transform: translate(2px,-2px); }
+.header-contact.ui-button { font-size: 14px; min-height: 48px; padding: 12px 20px; gap: 20px; }
+.ui-button.menu-trigger { display: none; }
+.hero-links .ui-button { font-size: 16px; }
+.intro-enter.ui-button { margin-top: 30px; padding: 17px 30px; gap: 36px; min-height: 58px; }
+.hero-scene-controls .ui-button { border-color: var(--line); }
+.project-image-arrow, .gallery-expand { width: 46px; height: 46px; border-radius: 50%; background: #dfbc91; color: #203026; border: 1px solid #eaccaa; box-shadow: 0 4px 16px #17231a18; }
+.project-filters button { border-radius: 999px; }
+.lightbox .ui-button { --control-bg: #ffffff10; --control-text: #f7f5ed; border-color: #ffffff4a; }
+.lightbox .ui-button:hover { background: #ffffff24; border-color: #dfbc91; }
+.circle-cta { background: #dfbc9110; border-color: #d4bd9a; transition: background-color .3s, transform .3s; }
+.circle-cta:hover { background: #dfbc9126; transform: translateY(-3px); }
+.replay-intro { border: 1px solid var(--line); border-radius: 999px; padding: 12px 18px; transition: background-color .25s, border-color .25s; }
+.replay-intro:hover { background: var(--surface); }
+
+@media (max-width: 800px) {
+  .ui-button.menu-trigger { display: inline-flex; }
+}
+@media (max-width: 600px) {
+  .header-actions { gap: 5px; }
+  .header-contact.ui-button { display: none; }
+  .header-actions .ui-button--icon { width: 44px; height: 44px; min-width: 44px; min-height: 44px; }
+  .hero-links { gap: 16px; }
+  .hero-links .ui-button { font-size: 16px; padding-inline: 22px; }
+  .footer-main > div:first-child > .replay-intro { flex-basis: auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ui-button, .ui-button svg, .circle-cta, .replay-intro { transition: none; }
+  .ui-button:hover:not(:disabled), .ui-button:active:not(:disabled), .circle-cta:hover { transform: none; }
+}
