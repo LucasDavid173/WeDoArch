@@ -1,10 +1,20 @@
+# Dependências e build
 node_modules/
 .next/
 out/
+*.tsbuildinfo
+
+# Ambiente: nunca versionar credenciais
 .env*
 !.env.example
-*.tsbuildinfo
-.tools/
+
+# Ferramentas e arquivos locais
 .netlify/
+.tools/
 *.log
-docs/*.zip
+.DS_Store
+Thumbs.db
+
+# Originais e arquivos privados ficam fora do repositório (C:\WeDoArch-originais)
+*.zip
+*.pdf

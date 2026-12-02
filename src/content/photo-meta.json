@@ -1,0 +1,68 @@
+{
+  "socias": {
+    "src": "/images/hd/socias.webp",
+    "width": 1440,
+    "height": 2560,
+    "blurDataURL": "data:image/webp;base64,UklGRuQAAABXRUJQVlA4INgAAAAwBQCdASoQABwAPtFUo0uoJKMhsAgBABoJbACdMoR3GQAFP6MuntcyxUwWTeI+Sv6YAAD4ILmF6icUEZcZxxlfPngi/ZGSVhi0GB0I+qVMa9fYj+aovnNgMZBdkHx1jc4/3TJJAxbA7OwZG4/X1zHZFYqYAzfcc+LgkL2IF1w4h3uVWv4iul/5VqWJ0BryV/ZUA3sP3OQ+Y6/VtLC8NZpYI3cUiqgyMDgFRIm2bf92u0O9cuTrl5AFGvjU0HnLvBiUkEjrt5L/7dORKkzdiF8i5QR3Ifr5wAA="
+  },
+  "residencial-fachada-diurna": {
+    "src": "/images/hd/residencial-fachada-diurna.webp",
+    "width": 2560,
+    "height": 1708,
+    "blurDataURL": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAABwAgCdASoQAAsAAsBMJbACdAYqrlNCF/a//bJgAP7wsnG2HXElXQiSB5vqnDr4aDarUQztniWjK6b9iIcNVcAp/+q3qq1FG7VM4A6O55vuROCnujMNMNikk22pidahCtLiGnn+BkemiCV117/JToTg7PYAAA=="
+  },
+  "residencial-fachada-noturna": {
+    "src": "/images/hd/residencial-fachada-noturna.webp",
+    "width": 2560,
+    "height": 1708,
+    "blurDataURL": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwAgCdASoQAAsAAsBMJbACdAYuvuIeB3QhAAD++SnZ7LYzy9/yfgRYz8plPiYEcZOZCWpuchdoKcPuwCzgEoYGSHE5n4iVYMbRK2UVc7dLgOfqN+QtBMwGgU5i9FyAAAA="
+  },
+  "residencial-entrada": {
+    "src": "/images/hd/residencial-entrada.webp",
+    "width": 1708,
+    "height": 2560,
+    "blurDataURL": "data:image/webp;base64,UklGRuIAAABXRUJQVlA4INYAAADwBACdASoQABgAPtFUo0uoJKMhsAgBABoJbACdAdwLe5asuohi1nFqVJbSAWefNNAA/ug/FiV/6wnibSnD5OtjgPqoIeYvybiXFayXkzJhWi/pd9LSqJRpcKqECSbOge1NVChadme2m2yvZr8fmWQGPKlB6V6PIPtjLle+F0UEwQSTfXl1e0hCskIFS3NaYqw+wS6rHNjJcJqMNPMoH7xa137hHhKDo9+IbbnmAkFHpP5BuRWV+R4wbfU+i4WFDGWxaWLURUnXavOf4N0tyPGCnAmNuAAA"
+  },
+  "interiores-jantar": {
+    "src": "/images/hd/interiores-jantar.webp",
+    "width": 1708,
+    "height": 2560,
+    "blurDataURL": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAAAQBQCdASoQABgAPtFUo0uoJKMhsAgBABoJZgCdMoRwAdA1BvaECp1fYRSlHQxGA5QAAP7qkSrTVMokSkP4WRwiH2P5YyixsbNqZZpIbLB87HgRsz230q3et+bxbFyUoj3cu/IqBgdeHAwoyiClVgJSBb7oJSjXeE8vx/z3YgP5MPfgBN0p8u1P0X6/oQQS0cQLEgs3+xdGi5TmiFZTD/w/DUDyFzeBbi86r1higAA="
+  },
+  "interiores-cozinha": {
+    "src": "/images/hd/interiores-cozinha.webp",
+    "width": 1708,
+    "height": 2560,
+    "blurDataURL": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAACQBACdASoQABgAPtFUo0uoJKMhsAgBABoJaACdMoMljEhejeMoLudB/6o32AAA4nzRwvln3U28J+9r3PSSLxU+T7c7beUmHv3K2bU/P4GJxEcrS12DGfWfhVXBpB57hVmwo4SrOTIfDH+XGUNKUS7xy3vi6A4S1lz08uICGVarpJ1u3292z653hkzB0UZ1gy+Te6gln/yQextVQAA="
+  },
+  "interiores-adega": {
+    "src": "/images/hd/interiores-adega.webp",
+    "width": 1706,
+    "height": 2560,
+    "blurDataURL": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAABwBACdASoQABgAPtFUo0uoJKMhsAgBABoJZgCdMoAlqBeR5Ld1RwqsjN/neAD+7qOy+BMTg6ld7rwWtvaMBURUMs0feLTo+bHMO6V+V6z6MTWaxNePdF9k1tlMMMeMSaS/VHd+iH1xLAeODAjQE0tcfCtPhEsy1HcsxhAAjZtTIN9Nu+ql9CktWu9165IawjPrvzGlBQ93ej642+Y3wOL4r+IQsAAA"
+  },
+  "banheiros-banheiro": {
+    "src": "/images/hd/banheiros-banheiro.webp",
+    "width": 2560,
+    "height": 1708,
+    "blurDataURL": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAQCdASoQAAsAAsBMJQBOgBcOxGv6HAAA/scrw6x6F7Ss6lecDmnCh9XSj/ogbOyhpwUEDothGMe5iz9G2jQu7ymROXcEr1eWS2PKRn4gyfAn3PhxRY1zFwyE/xIAAAA="
+  },
+  "banheiros-lavabo": {
+    "src": "/images/hd/banheiros-lavabo.webp",
+    "width": 1708,
+    "height": 2560,
+    "blurDataURL": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAABQBACdASoQABgAPtFUo0uoJKMhsAgBABoJQBOmUI7gOg+WyHa3Lhy9uaoAAP7UNAZ5RxYuOBB73uA5wRRyQDT1aVDEfIvn1B8AxkfZT/eRDq66CuPx44vEQCJ3aN1bKZDh9Z4zOt8pqvdRc5d70bQ4f23D95/1bFpbzLk/79qFUVboX2+43SnRrgusH+45HWwD8xHs9yZN0pTERwAAAA=="
+  },
+  "gourmet-balcao": {
+    "src": "/images/hd/gourmet-balcao.webp",
+    "width": 2560,
+    "height": 1708,
+    "blurDataURL": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAABQAgCdASoQAAsAAsBMJaACdAYuvjVzXfY+T0AA8UDr7iGbDpvTyqiynssyKEGWNa999Gl61QduqugeTK8otHqOGvktaTYWIOqoFgRGIhvm8Spk8P+9HSfyh5t0XZZ09qPKI4PuAAA="
+  },
+  "gourmet-mesa": {
+    "src": "/images/hd/gourmet-mesa.webp",
+    "width": 2560,
+    "height": 1708,
+    "blurDataURL": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAQAgCdASoQAAsAAsBMJbACdAYuvUhXltCAAP6EGEkSggesa/vTFkz+M/7X5nhBWG9bldlSW4uEYZ6PXX5AcoZERFChr8vndc4OmYhAI8J4nhCme6yZ9eCvSB/HMN9Jm7Xg6IjdjtYGviwQZa3iUT6AAAA="
+  }
+}

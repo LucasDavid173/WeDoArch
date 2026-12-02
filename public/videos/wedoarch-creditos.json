@@ -1,0 +1,27 @@
+{
+  "origin": "Materiais fornecidos pela We Do Arch em 22/11/2026.",
+  "authorship": "Autoria das gravações não informada. Não há atribuição presumida de filmagem ou execução dos ambientes.",
+  "processing": "Derivados H.264, 576x1024, sem áudio, faststart, aproximadamente 8 segundos por cena e retorno dissolvido. Originais preservados.",
+  "scenes": [
+    {
+      "id": "V01",
+      "file": "wedoarch-quarto.mp4"
+    },
+    {
+      "id": "V02",
+      "file": "wedoarch-cozinha.mp4"
+    },
+    {
+      "id": "V03",
+      "file": "wedoarch-lavabo.mp4"
+    },
+    {
+      "id": "V04",
+      "file": "wedoarch-banheiro.mp4"
+    },
+    {
+      "id": "V05",
+      "file": "wedoarch-fachada.mp4"
+    }
+  ]
+}

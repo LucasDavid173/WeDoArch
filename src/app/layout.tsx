@@ -1,13 +1,15 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
-import { Header } from "@/components/header";
-import { Footer } from "@/components/footer";
+import { Header } from "@/components/layout/header";
+import { Footer } from "@/components/layout/footer";
 import { site } from "@/content/site";
-import { ExperienceEffects } from "@/components/experience-effects";
-import { WelcomeIntro } from "@/components/welcome-intro";
-import "./globals.css";
-import "./experience.css";
-import "./controls.css";
+import { ExperienceEffects } from "@/components/effects/experience-effects";
+import { WelcomeIntro } from "@/components/layout/welcome-intro";
+import { ReturnNavigation } from "@/components/layout/return-navigation";
+import "@/styles/globals.css";
+import "@/styles/experience.css";
+import "@/styles/controls.css";
+import "@/styles/effects.css";
 
 const sans = localFont({ src: "../../node_modules/@fontsource-variable/dm-sans/files/dm-sans-latin-wght-normal.woff2", variable: "--font-sans", display: "swap" });
 const serif = localFont({ src: [
@@ -31,5 +33,5 @@ const themeScript = `(function(){try{var t=localStorage.getItem('wda-theme');doc
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   const jsonLd = { "@context": "https://schema.org", "@type": "Organization", name: site.name, description: site.description, sameAs: [site.instagram, site.links], address: { "@type": "PostalAddress", addressLocality: "Natal", addressRegion: "RN", addressCountry: "BR" } };
-  return <html lang="pt-BR" suppressHydrationWarning className={`${sans.variable} ${serif.variable}`}><head><script dangerouslySetInnerHTML={{ __html: themeScript }} /></head><body><a className="skip-link" href="#conteudo">Pular para o conteúdo</a><ExperienceEffects /><WelcomeIntro /><Header /><main id="conteudo" tabIndex={-1}>{children}</main><Footer /><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} /></body></html>;
+  return <html lang="pt-BR" data-scroll-behavior="smooth" suppressHydrationWarning className={`${sans.variable} ${serif.variable}`}><head><script dangerouslySetInnerHTML={{ __html: themeScript }} /></head><body><a className="skip-link" href="#conteudo">Pular para o conteúdo</a><ExperienceEffects /><WelcomeIntro /><Header /><main id="conteudo" tabIndex={-1}><ReturnNavigation />{children}</main><Footer /><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} /></body></html>;
 }
